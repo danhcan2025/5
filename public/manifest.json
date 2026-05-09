@@ -1,0 +1,15 @@
+{
+  "name": "Mũi Né Smart",
+  "short_name": "MNSmart",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Home_icon_black.svg/512px-Home_icon_black.svg.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Mũi Né Smart",
+  "description": "Ứng dụng điều khiển nhà thông minh",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
